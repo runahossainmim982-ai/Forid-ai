@@ -1,0 +1,6 @@
+{
+  "name": "Sports Live",
+  "description": "A polished Material 3 application to stream sports channels with an elegant TV player interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
